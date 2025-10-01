@@ -7,5 +7,6 @@ requires-python = ">=3.11"
 dependencies = [
     "python-dotenv>=1.0.1",
     "titanoboa>=0.2.4",
+    "vyper==0.4.1",
     "web3>=7.3.1",
 ]

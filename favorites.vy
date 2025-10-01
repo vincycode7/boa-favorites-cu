@@ -1,6 +1,6 @@
 # I'm a comment!
 
-# pragma version 0.4.1
+# @version 0.4.1
 # @license MIT
 
 struct Person:
